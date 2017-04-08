@@ -30,12 +30,12 @@ Rarely is it useful to simply run an executable in the same folder because they 
 
 I will end up with a total of six folders because there are 6 unique jobs, PAR keyword will be replaced with the job id as follows:
 
-Dir0
-Dir1
-Dir2
-Dir3
-Dir4
-Dir5
+ * Dir0
+ * Dir1
+ * Dir2
+ * Dir3
+ * Dir4
+ * Dir5
 
 ## Parallel Run IV
 
@@ -46,11 +46,11 @@ It is also worth mentioning that many executables take command line arguments if
 
 This will produce the same folder structure as before but with an extra folder in each of the unique directories as such
 
-Dir0->FOLDER
-Dir1->FOLDER
-Dir2->FOLDER
-Dir3->FOLDER
-Dir4->FOLDER
-Dir5->FOLDER
+ * Dir0->FOLDER
+ * Dir1->FOLDER
+ * Dir2->FOLDER
+ * Dir3->FOLDER
+ * Dir4->FOLDER
+ * Dir5->FOLDER
 
 Notice that the PAR keyword can also be used in the command line arguments and the correct substitution will be made.
